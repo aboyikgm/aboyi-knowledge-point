@@ -1,0 +1,2 @@
+# Replace this example with the exact seller record supplied by Google AdSense.
+# Example: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
