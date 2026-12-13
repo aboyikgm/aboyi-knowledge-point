@@ -56,7 +56,7 @@ The included RLS policies allow public visitors to read published articles and s
 Add the domain in your hosting provider's Domain settings, then follow the exact DNS records supplied by Netlify/Vercel at your domain registrar. Set `VITE_SITE_URL` to the preferred canonical URL (https://www.example.com or https://example.com), redeploy, and configure the other hostname to redirect to it.
 
 ## 6. SEO launch checklist
-- Replace `https://www.yourdomain.com` in `public/robots.txt` and `scripts/generate-sitemap.mjs` with your actual domain.
+- Replace `https://aboyi-knowledge-point.netlify.app` in `public/robots.txt` and `scripts/generate-sitemap.mjs` with your actual domain.
 - Build once (`npm run build`) to generate `public/sitemap.xml`, then submit it in Google Search Console.
 - Add the property to Search Console and verify domain ownership.
 - Use descriptive, original titles, useful internal links, compressed images and accurate article metadata.

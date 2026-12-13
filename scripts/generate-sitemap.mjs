@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import { starterArticles } from '../src/data/articles.js'
-const site = (process.env.VITE_SITE_URL || 'https://www.yourdomain.com').replace(/\/$/, '')
+const site = (process.env.VITE_SITE_URL || 'https://aboyi-knowledge-point.netlify.app').replace(/\/$/, '')
 const routes = ['/', '/about', '/contact', '/privacy-policy', '/terms', '/disclaimer', '/blog', '/categories']
 const paths = [...routes, ...starterArticles.map(article => `/article/${article.slug}`)]
 const urls = paths.map(path => `<url><loc>${site}${path}</loc><changefreq>weekly</changefreq><priority>${path === '/' ? '1.0' : '0.6'}</priority></url>`).join('')
